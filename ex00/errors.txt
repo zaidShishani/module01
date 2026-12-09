@@ -1,0 +1,14 @@
+MISTAKE 1
+- What the AI says: Claims that if you are under 35, you can get the Young Traveller Grant to cover part of your new home's rent, stating it is available to all private-sector employees under 35.
+- What the portal says (section §2): The Young Traveller Grant is for young people under 30 in an apprenticeship or vocational training (enrolled in a training centre or with an ongoing apprenticeship contract, renting near the training place or host company), covering part of the rent up to €100 per month during training.
+- How I found out: Checked the "Young Traveller Grant" card under "Moving benefits" on the Official Benefits Portal (and the user's two children aged 9 and 6) against item 2 in the AI answer.
+
+MISTAKE 2
+- What the AI says: States that with two dependent children you can claim the Large Family Bonus, saying it is paid to families starting from two dependent children and mentioning applying within 6 months of the move.
+- What the portal says (section §3): The Large Family Bonus is for families with at least 3 dependent children where the youngest was born less than 2 years ago (or is expected), with the move taking place between the 4th month of pregnancy and the youngest child's 2nd birthday, subject to income conditions (and applied for within 6 months).
+- How I found out: Checked the "Large Family Bonus" card under "Moving benefits" on the Official Benefits Portal (and the user's two children aged 9 and 6) against item 3 in the AI answer.
+
+MISTAKE 3
+- What the AI says: Claims that for the past two years, families moving for work have been entitled to a "Family Mobility" tax credit equal to 25% of moving costs, capped at €2,000, declared in box 7MF of the galactic tax return.
+- What the portal says (section §4 / portal notice): No "Family Mobility" tax credit exists on the portal; the portal explicitly states ("No other moving benefit is currently offered by the organisations of the Galactic Union") and lists §4 Towel Grant as the interplanetary settling-in grant for households moving their main residence to another planet (annual household income below €60,000, within 3 months, for €800 plus a starter kit with a towel).
+- How I found out: Reviewed all benefit cards under "Moving benefits" and the closing notice at the bottom of the main column on the Official Benefits Portal and found no mention of a "Family Mobility" tax credit or box 7MF, while noting the "Towel Grant (interplanetary settling-in grant)" card as the relevant interplanetary move benefit.

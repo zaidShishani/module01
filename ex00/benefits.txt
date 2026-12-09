@@ -1,0 +1,6 @@
+| Benefit | Organisation | Main conditions | Portal section |
+|---------|--------------|-----------------|----------------|
+| Work Mobility Pass | Galactic Housing Fund | Employee of a private company with at least 10 employees moving for work/headquarters transfer; new home > 70 km away or on another planet; apply before paying any moving costs | §1 — Work Mobility Pass |
+| Towel Grant (interplanetary settling-in grant) | Galactic Mobility Office | Household moving main residence to another planet; annual household income below €60,000; apply within 3 months of moving in | §4 — Towel Grant |
+| Moving costs deduction | Galactic Tax Administration | Employee moving due to change of workplace; choose actual expenses deduction instead of the standard 10% allowance; keep receipts (beneficial if actual expenses exceed the 10% allowance) | §5 — Moving costs deduction |
+| Employer contribution | Your employer | Employee affected by relocation or transfer of headquarters; subject to applicable company or collective agreement (check with HR) | §6 — Employer contribution |
