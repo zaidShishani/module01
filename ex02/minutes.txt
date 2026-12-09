@@ -12,7 +12,7 @@ ACTIONS
 | Produce matt brass prototypes | Thomas | In 9 days |
 | Redo ad budget breakdown for 12,000 euros | Leo | In 4 days |
 | Submit influencer list with cost estimate | Leo | In 8 days |
-| Get 12,000-euro ad budget approved by finance | Marek | In 8 days |
+| Get 12,000-euro ad budget approved by finance for ads on the Sub-Etha| Marek | In 8 days |
 | Write the photo shoot brief | Sofia | Within 1 week |
 | Confirm photo shoot with photographer (in 14 days) and write meeting minutes | Adam Keys | Tonight (minutes) / ASAP (photographer confirmation) |
 OPEN ISSUES
